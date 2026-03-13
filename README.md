@@ -1,17 +1,3 @@
-# 🫀 MortalityMap
-
-**Statistical Survival Analysis Framework for Chronic Disease Mortality in Healthcare Systems**
-
-> 🏆 **First Prize — World Health Informatics Fair 2025**  
-> Built by a Health Informatics Professional with 40+ years of clinical data science experience
-
-[![Python](https://img.shields.io/badge/Python-3.9%2B-blue)](https://python.org)
-[![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
-[![Tests](https://img.shields.io/badge/Tests-Passing-brightgreen)]()
-[![Stats](https://img.shields.io/badge/Methods-6%20Statistical%20Techniques-orange)]()
-
----
-
 ## 📌 What Is This Project?
 
 MortalityMap is a production-grade Python statistical analysis framework that applies **6 peer-reviewed statistical methods** to a Medicare-style chronic disease dataset. It analyzes survival outcomes, readmission rates, and comorbidity structures across three major disease cohorts: **Congestive Heart Failure (CHF)**, **COPD**, and **Type 2 Diabetes (T2DM)**.
@@ -175,30 +161,6 @@ See [`docs/STATISTICS_GUIDE.md`](docs/STATISTICS_GUIDE.md) for a complete plain-
 | seaborn | 0.13.0 | Statistical plots |
 | pytest | 7.4.3 | Unit testing |
 
----
+--
 
-## 📜 Citation
-
-If you use this framework in academic work:
-
-```bibtex
-@software{mortalitymap2025,
-  title  = {MortalityMap: Statistical Survival Analysis Framework for Chronic Disease},
-  author = {Your Name},
-  year   = {2025},
-  url    = {https://github.com/YOUR_USERNAME/mortalitymap}
-}
-```
-
----
-
-## 📄 License
-
-MIT License — free to use, modify, and distribute with attribution.
-
----
-
-## 🤝 Connect
-
-Built with 40+ years of Health Informatics expertise.  
-Questions, collaborations, or feedback welcome via GitHub Issues or LinkedIn.
+--
